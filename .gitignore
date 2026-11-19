@@ -12,6 +12,10 @@ test/
 *.xlsx
 *.txt
 prompt.txt
+<<<<<<< HEAD
+=======
+*.png
+>>>>>>> origin/main
 
 # Virtual Environment
 .venv/
@@ -20,4 +24,11 @@ prompt.txt
 .vscode/
 
 # Environment variables file
+<<<<<<< HEAD
 .env
+=======
+.env
+
+# Git commit cache
+.commit_cache/
+>>>>>>> origin/main
