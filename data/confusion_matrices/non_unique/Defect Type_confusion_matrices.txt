@@ -1,3 +1,12 @@
+Confusion Matrix for gemini-3.5-flash-lite
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
 Confusion Matrix for gpt-5.4-nano
                            Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
 Algorithm/Method                          0                          0         0         0          0     91
@@ -7,7 +16,34 @@ Function                                  0                          0         0
 Interface                                 0                          0         0         0          0     20
 Other                                     0                          0         0         0          0      0
 
-Confusion Matrix for gpt-5.6-luna
+Confusion Matrix for gemini-3.5-flash
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
+Confusion Matrix for gemini-3.7-flash
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
+Confusion Matrix for gpt-4.1-mini
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
+Confusion Matrix for gpt-5.4-mini
                            Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
 Algorithm/Method                          0                          0         0         0          0     91
 Assignment/Initialization                 0                          0         0         0          0     53
@@ -25,7 +61,25 @@ Function                                  0                          0         0
 Interface                                 0                          0         0         0          0     20
 Other                                     0                          0         0         0          0      0
 
+Confusion Matrix for gemini-3.1-flash-lite
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
 Confusion Matrix for gpt-5-mini
+                           Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
+Algorithm/Method                          0                          0         0         0          0     91
+Assignment/Initialization                 0                          0         0         0          0     53
+Checking                                  0                          0         0         0          0     95
+Function                                  0                          0         0         0          0      7
+Interface                                 0                          0         0         0          0     20
+Other                                     0                          0         0         0          0      0
+
+Confusion Matrix for gemini-3.8-flash
                            Algorithm/Method  Assignment/Initialization  Checking  Function  Interface  Other
 Algorithm/Method                          0                          0         0         0          0     91
 Assignment/Initialization                 0                          0         0         0          0     53
